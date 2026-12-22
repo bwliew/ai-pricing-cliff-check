@@ -2,6 +2,7 @@
 
 [![AI Cliff Countdown](https://priceory.com/badge/ai-cliff-countdown.svg)](https://priceory.com/changes)
 [![AI Rate Cliffs Tracker](https://priceory.com/badge/ai-rate-cliffs.svg)](https://priceory.com/changes)
+[![Voice AI Cliff](https://priceory.com/badge/voice-cliff.svg)](https://priceory.com/vs/gemini-live-vs-openai-realtime#vs-be)
 
 Zero-dependency MIT CLI (Python 3.9+ and Node 20+ stdlib only) that checks repositories and CI pipelines against confirmed Q1 2027 AI API shutdowns and billing multipliers.
 

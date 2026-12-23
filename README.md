@@ -1,8 +1,8 @@
 # ai-pricing-cliff-check
 
-[![AI Cliff Countdown](https://priceory.com/badge/ai-cliff-countdown.svg)](https://priceory.com/changes)
-[![AI Rate Cliffs Tracker](https://priceory.com/badge/ai-rate-cliffs.svg)](https://priceory.com/changes)
-[![Voice AI Cliff](https://priceory.com/badge/voice-cliff.svg)](https://priceory.com/vs/gemini-live-vs-openai-realtime#vs-be)
+[![AI Cliff Countdown](https://priceory.com/badge/ai-cliff-countdown.svg)](https://priceory.com/changes?utm_source=gh_readme)
+[![AI Rate Cliffs Tracker](https://priceory.com/badge/ai-rate-cliffs.svg)](https://priceory.com/changes?utm_source=gh_readme)
+[![Voice AI Cliff](https://priceory.com/badge/voice-cliff.svg)](https://priceory.com/vs/gemini-live-vs-openai-realtime?utm_source=gh_readme#vs-be)
 
 Zero-dependency MIT CLI (Python 3.9+ and Node 20+ stdlib only) that checks repositories and CI pipelines against confirmed Q1 2027 AI API shutdowns and billing multipliers.
 
@@ -55,10 +55,10 @@ Published vendor notices tracked across **270 providers** and **1,471 plans** wi
   - `https://priceory.com/api/v1/llm-apis`
   - `https://priceory.com/api/v1/gpu`
   - `https://priceory.com/api/v1/probe-status`
-- Voice AI Duplex & TTS Break-Even: `https://priceory.com/vs/gemini-live-vs-openai-realtime#vs-be`
+- Voice AI Duplex & TTS Break-Even: `https://priceory.com/vs/gemini-live-vs-openai-realtime?utm_source=gh_readme#vs-be`
 - Gemini Cache-Hit & Jan 12 1.25x Write Calculator: `https://priceory.com/vs/gemini-helium-vs-gemini-hydrogen#vs-be`
 - Flat-Renewal Cloud & VPS Audit: `https://priceory.com/deals/no-renewal-hike-cloud`
 - Recurring Cloud & SaaS Bill Cutter: `https://priceory.com/save`
-- Pricing Changelog: `https://priceory.com/changes`
+- Pricing Changelog: `https://priceory.com/changes?utm_source=gh_readme`
 
 License: MIT | Corrections & notices: priceory@gmail.com
